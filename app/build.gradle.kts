@@ -1,17 +1,17 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
-    alias(libs.plugins.ksp)
+    alias(libs.plugins.google.services)
 }
 
 android {
-    namespace = "com.example.damflix7"
+    namespace = "com.example.damflix8"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.damflix7"
+        applicationId = "com.example.damflix8"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
@@ -49,9 +49,12 @@ dependencies {
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
     implementation(libs.androidx.lifecycle.runtime.compose)
-    implementation(libs.androidx.room.runtime)
-    implementation(libs.androidx.room.ktx)
-    ksp(libs.androidx.room.compiler)
+    // Firebase: el BOM gestiona las versiones compatibles
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.firestore)
+    // Retrofit + Gson para la API de TVMaze
+    implementation(libs.retrofit)
+    implementation(libs.retrofit.converter.gson)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     testImplementation(libs.junit)

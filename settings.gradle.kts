@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "DAMFlix7"
+rootProject.name = "DAMFlix8"
 include(":app")

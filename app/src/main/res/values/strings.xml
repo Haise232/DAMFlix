@@ -1,58 +1,70 @@
 <resources>
-    <string name="app_name">DAMFlix7</string>
-    <string name="titulo_app">DAMFlix - Room</string>
-    <string name="drawer_cabecera">DAMFlix - Room ORM</string>
+    <string name="app_name">DAMFlix8</string>
+    <string name="titulo_app">DAMFlix - Cloud</string>
+    <string name="drawer_cabecera">DAMFlix - Firestore</string>
     <string name="abrir_menu">Abrir menú</string>
 
     <!-- Navegación -->
     <string name="nav_inicio">Inicio</string>
-    <string name="nav_listado">Listado</string>
-    <string name="nav_anadir">Añadir</string>
+    <string name="nav_catalogo">Mi Catálogo Nube</string>
+    <string name="nav_anadir">Añadir Película</string>
+    <string name="nav_explorar">Explorar Online</string>
     <string name="nav_perfil">Perfil</string>
     <string name="nav_detalle">Detalle</string>
 
     <!-- Pantalla de inicio -->
     <string name="inicio_bienvenida">Bienvenido a DAMFlix</string>
-    <string name="inicio_subtitulo">Tu catálogo personal de películas</string>
+    <string name="inicio_subtitulo">Tu catálogo de películas en la nube</string>
     <string name="inicio_peliculas">Películas</string>
     <string name="inicio_favoritas">Favoritas</string>
     <string name="inicio_ver_catalogo">Ver catálogo</string>
     <string name="inicio_anadir">Añadir película</string>
 
-    <!-- Listado -->
-    <string name="lista_vacia">No hay películas en el catálogo</string>
+    <!-- Catálogo nube -->
+    <string name="msg_catalogo_vacio">No hay películas en tu nube todavía</string>
     <string name="quitar_favorito">Quitar de favoritos</string>
     <string name="marcar_favorito">Marcar como favorita</string>
-    <string name="genero_anio">%1$s • %2$d</string>
+    <string name="desc_editar">Editar película</string>
+    <string name="desc_eliminar">Eliminar película</string>
+    <string name="director_anio">%1$s • %2$d</string>
     <string name="estado_vista">Vista</string>
     <string name="estado_pendiente">Pendiente</string>
+    <string name="dialogo_borrar_titulo">Eliminar película</string>
+    <string name="dialogo_borrar_texto">¿Seguro que quieres borrar \"%1$s\" de tu nube?</string>
+    <string name="btn_eliminar">Eliminar</string>
+    <string name="btn_cancelar">Cancelar</string>
 
     <!-- Detalle -->
-    <string name="detalle_volver">Volver al catálogo</string>
+    <string name="btn_volver">Volver al catálogo</string>
     <string name="detalle_cargando">Cargando datos de la película...</string>
-    <string name="detalle_director">Director/a: %1$s</string>
+    <string name="detalle_director">Director/a o Cadena: %1$s</string>
     <string name="detalle_anio">Año de estreno: %1$d</string>
-    <string name="detalle_genero">Género: %1$s</string>
     <string name="detalle_estado">Estado: %1$s</string>
     <string name="detalle_favorita">Está en tus favoritas</string>
-    <string name="detalle_sin_descripcion">Sin descripción</string>
-    <string name="detalle_error">Error: %1$s</string>
+    <string name="detalle_importada">Importada desde TVMaze</string>
 
-    <!-- Formulario -->
-    <string name="form_titulo">Registrar Película</string>
+    <!-- Formulario alta / edición -->
+    <string name="titulo_nueva_pelicula">Nueva Película en Nube</string>
+    <string name="titulo_editar_pelicula">Editar Película</string>
     <string name="form_label_titulo">Título de la película</string>
     <string name="form_hint_titulo">Ej: Interstellar</string>
-    <string name="form_label_director">Director/a</string>
+    <string name="form_label_director">Director / Cadena</string>
     <string name="form_hint_director">Ej: Christopher Nolan</string>
-    <string name="form_label_genero">Género</string>
-    <string name="form_hint_genero">Ej: Ciencia Ficción</string>
     <string name="form_label_anio">Año de estreno</string>
     <string name="form_hint_anio">Ej. 2014</string>
     <string name="form_error_anio">Introduce un año válido</string>
-    <string name="form_label_descripcion">Descripción</string>
-    <string name="form_vista">Película vista</string>
-    <string name="form_pendiente">Película pendiente</string>
-    <string name="form_guardar">Guardar Película</string>
+    <string name="form_ya_vista">Ya he visto esta película</string>
+    <string name="btn_guardar">Guardar en Firestore</string>
+    <string name="btn_actualizar">Actualizar Película</string>
+
+    <!-- Explorar online (TVMaze) -->
+    <string name="label_buscar_api">Buscar producción online...</string>
+    <string name="desc_buscar">Buscar</string>
+    <string name="btn_reintentar">Reintentar</string>
+    <string name="btn_importar_nube">Guardar</string>
+    <string name="msg_sin_resultados">No se ha encontrado nada con esa búsqueda</string>
+    <string name="error_sin_conexion">No hay conexión a Internet. Revisa tu red.</string>
+    <string name="error_servidor_http">Error al consultar el catálogo remoto.</string>
 
     <!-- Perfil -->
     <string name="avatar_description">Avatar del usuario</string>
